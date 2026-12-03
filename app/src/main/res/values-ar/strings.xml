@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">تحميل سريع وبسيط</string>
+
+    <string name="hero_title">حمّل أي شيء بسرعة</string>
+    <string name="hero_sub">الصق رابطاً، أو انسخه وافتح التطبيق</string>
+    <string name="url_hint">الصق الرابط هنا</string>
+    <string name="paste">لصق</string>
+    <string name="search">بحث</string>
+    <string name="analyzing">جارٍ تحليل الرابط…</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_downloads">التحميلات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="sheet_music">موسيقى</string>
+    <string name="sheet_video">فيديو</string>
+    <string name="sheet_images">صور</string>
+    <string name="sheet_gifs">GIF</string>
+    <string name="quality_title">جودة الفيديو</string>
+    <string name="quality_best">أفضل جودة متاحة</string>
+    <string name="images_title">اختر الصور (%1$d/%2$d)</string>
+    <string name="gifs_title">اختر الـ GIF (%1$d/%2$d)</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="select_none">إلغاء التحديد</string>
+
+    <string name="download">تحميل</string>
+    <string name="download_n">تحميل (%1$d)</string>
+    <string name="added_toast">تمت الإضافة إلى التحميلات (%1$d)</string>
+
+    <string name="empty_downloads">لا توجد تحميلات بعد.\nالصق رابطاً لتبدأ.</string>
+    <string name="status_queued">في الانتظار…</string>
+    <string name="status_running">جارٍ التحميل… %1$d%%</string>
+    <string name="status_done">تم الحفظ</string>
+    <string name="status_failed">فشل</string>
+    <string name="status_canceled">أُلغي</string>
+
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_open">فتح</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_vault">نقل إلى الخزنة</string>
+
+    <string name="err_invalid">هذا لا يبدو رابطاً صالحاً.</string>
+    <string name="err_no_media">لم يتم العثور على ملفات قابلة للتحميل في هذا الرابط.</string>
+    <string name="err_generic">تعذّر تحليل هذا الرابط.</string>
+    <string name="err_engine">محرك التحميل ليس جاهزاً بعد.</string>
+
+    <string name="engine_starting">جارٍ تجهيز محرك التحميل…</string>
+    <string name="engine_failed">فشل تشغيل محرك التحميل.</string>
+    <string name="engine_retry">إعادة المحاولة</string>
+
+    <string name="cant_open">لا يوجد تطبيق لفتح هذا الملف.</string>
+    <string name="share_chooser">مشاركة عبر</string>
+
+    <string name="channel_name">التحميلات</string>
+    <string name="notif_title">ApexDL يقوم بالتحميل</string>
+    <string name="notif_text">%1$d تحميل نشط</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="set_folder">مجلد التحميل</string>
+    <string name="set_folder_default">Downloads/ApexDL</string>
+    <string name="set_folder_free">%1$s متاحة</string>
+    <string name="set_folder_reset">استخدام المجلد الافتراضي</string>
+    <string name="set_vault">الخزنة</string>
+    <string name="set_vault_desc">احفظ ملفاتك الخاصة برقم سري</string>
+    <string name="set_language">اللغة</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="set_share">مشاركة التطبيق</string>
+    <string name="set_share_desc">أرسل ملف ApexDL لصديقك</string>
+    <string name="set_about">حول</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_engine">المحرك: yt-dlp %1$s</string>
+    <string name="about_text">تطبيق تحميل خفيف وبسيط. حمّل فقط المحتوى الذي يحق لك حفظه.</string>
+    <string name="ok">حسناً</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="vault_title">الخزنة</string>
+    <string name="vault_create_title">أنشئ رقماً سرياً</string>
+    <string name="vault_create_desc">اختر رقماً سرياً (من 4 إلى 8 أرقام) لحماية الخزنة.</string>
+    <string name="vault_enter_title">أدخل الرقم السري</string>
+    <string name="vault_pin_hint">الرقم السري</string>
+    <string name="vault_confirm_hint">أعد كتابة الرقم السري</string>
+    <string name="vault_continue">متابعة</string>
+    <string name="vault_unlock">فتح</string>
+    <string name="vault_wrong">الرقم السري خاطئ</string>
+    <string name="vault_mismatch">الرقمان غير متطابقين</string>
+    <string name="vault_short">يجب أن يكون الرقم من 4 إلى 8 أرقام</string>
+    <string name="vault_empty">الخزنة فارغة.\nاستخدم زر القفل في التحميلات لنقل الملفات إلى هنا.</string>
+    <string name="vault_restore">إخراج من الخزنة</string>
+    <string name="vault_moved_toast">تم النقل إلى الخزنة</string>
+    <string name="vault_restored_toast">تمت الإعادة إلى مجلدك</string>
+    <string name="vault_failed_toast">تعذّر نقل الملف</string>
+    <string name="vault_need_pin">أنشئ رقماً سرياً أولاً من الإعدادات ← الخزنة</string>
+</resources>
