@@ -99,3 +99,18 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: app/build/outputs/apk/release/*.apk
+
+      # Updates a rolling "latest" release on every push to main/master
+      # so your website can point to a direct, always-fresh APK download link.
+      - name: Update rolling latest release on branch push
+        if: github.event_name == 'push' && !startsWith(github.ref, 'refs/tags/') && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: ApexDL Latest Build
+          body: |
+            أحدث نسخة مبنية تلقائياً من الفرع الرئيسي (`${{ github.ref_name }}`) لتطبيق **ApexDL**.
+          files: app/build/outputs/apk/release/*.apk
+          draft: false
+          prerelease: false
+          make_latest: true
