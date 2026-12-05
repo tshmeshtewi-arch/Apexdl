@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">ApexDL</string>
+    <string name="tagline">Fast &amp; simple downloader</string>
+
+    <string name="hero_title">Download anything, fast</string>
+    <string name="hero_sub">Paste a link, or browse a site and pick a video</string>
+    <string name="url_hint">Paste a link here</string>
+    <string name="paste">Paste</string>
+    <string name="search">Search</string>
+    <string name="analyzing">Analyzing the link…</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="sheet_music">Music</string>
+    <string name="sheet_video">Video</string>
+    <string name="sheet_images">Images</string>
+    <string name="sheet_gifs">GIF</string>
+    <string name="quality_title">Video quality</string>
+    <string name="quality_best">Best available</string>
+    <string name="images_title">Choose images (%1$d/%2$d)</string>
+    <string name="gifs_title">Choose GIFs (%1$d/%2$d)</string>
+    <string name="select_all">Select all</string>
+    <string name="select_none">Clear</string>
+
+    <string name="download">Download</string>
+    <string name="download_n">Download (%1$d)</string>
+    <string name="added_toast">Added to downloads (%1$d)</string>
+
+    <string name="empty_downloads">No downloads yet.\nPaste a link to get started.</string>
+    <string name="status_queued">Waiting…</string>
+    <string name="status_running">Downloading… %1$d%%</string>
+    <string name="status_done">Saved</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_canceled">Canceled</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_vault">Move to vault</string>
+
+    <string name="err_invalid">That doesn\'t look like a valid link.</string>
+    <string name="err_no_media">No downloadable media was found in this link.</string>
+    <string name="err_generic">Couldn\'t analyze this link.</string>
+    <string name="err_engine">The download engine is not ready yet.</string>
+
+    <string name="engine_starting">Preparing the download engine…</string>
+    <string name="engine_failed">The download engine failed to start.</string>
+    <string name="engine_retry">Retry</string>
+
+    <string name="cant_open">No app found to open this file.</string>
+    <string name="share_chooser">Share via</string>
+
+    <string name="channel_name">Downloads</string>
+    <string name="notif_title">ApexDL is downloading</string>
+    <string name="notif_text">%1$d active download(s)</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="set_folder">Download folder</string>
+    <string name="set_folder_default">Downloads/ApexDL</string>
+    <string name="set_folder_free">%1$s free</string>
+    <string name="set_folder_reset">Use the default folder</string>
+    <string name="set_vault">Vault</string>
+    <string name="set_vault_desc">Keep private files behind a PIN</string>
+    <string name="set_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="set_share">Share the app</string>
+    <string name="set_share_desc">Send the ApexDL APK to a friend</string>
+    <string name="set_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_engine">Engine: yt-dlp %1$s</string>
+    <string name="about_text">ApexDL is an app for downloading videos, images, GIFs and audio.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="vault_title">Vault</string>
+    <string name="vault_create_title">Create a PIN</string>
+    <string name="vault_create_desc">Choose a PIN (4–8 digits) to protect your vault.</string>
+    <string name="vault_enter_title">Enter your PIN</string>
+    <string name="vault_pin_hint">PIN</string>
+    <string name="vault_confirm_hint">Repeat the PIN</string>
+    <string name="vault_continue">Continue</string>
+    <string name="vault_unlock">Unlock</string>
+    <string name="vault_wrong">Wrong PIN</string>
+    <string name="vault_mismatch">The PINs don\'t match</string>
+    <string name="vault_short">The PIN must be 4–8 digits</string>
+    <string name="vault_empty">The vault is empty.\nUse the lock button in Downloads to move files here.</string>
+    <string name="vault_restore">Move out of the vault</string>
+    <string name="vault_moved_toast">Moved to the vault</string>
+    <string name="vault_restored_toast">Moved back to your folder</string>
+    <string name="vault_failed_toast">Couldn\'t move the file</string>
+    <string name="vault_need_pin">Create a PIN first from Settings → Vault</string>
+
+    <string name="browse_title">Browse a site</string>
+    <string name="close">Close</string>
+    <string name="reload">Reload</string>
+    <string name="support_title">Support</string>
+    <string name="support_instagram">Instagram</string>
+    <string name="support_tiktok">TikTok</string>
+    <string name="support_discord">Support server (Discord)</string>
+    <string name="support_dev">Developer on Discord</string>
+    <string name="support_whatsapp">WhatsApp</string>
+</resources>
